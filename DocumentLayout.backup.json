@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Giaodienkhaithacdulieu\\khaithacdulieu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{502D39F3-5BF7-4049-9EF8-02AA3D3B1A41}|khaithacdulieu.pyproj|E:\\Giaodienkhaithacdulieu\\khaithacdulieu\\phanmemchinh.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{502D39F3-5BF7-4049-9EF8-02AA3D3B1A41}|khaithacdulieu.pyproj|solutionrelative:phanmemchinh.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502D39F3-5BF7-4049-9EF8-02AA3D3B1A41}|khaithacdulieu.pyproj|E:\\Giaodienkhaithacdulieu\\khaithacdulieu\\app_giasu.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{502D39F3-5BF7-4049-9EF8-02AA3D3B1A41}|khaithacdulieu.pyproj|solutionrelative:app_giasu.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502D39F3-5BF7-4049-9EF8-02AA3D3B1A41}|khaithacdulieu.pyproj|E:\\Giaodienkhaithacdulieu\\khaithacdulieu\\hetuvan.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{502D39F3-5BF7-4049-9EF8-02AA3D3B1A41}|khaithacdulieu.pyproj|solutionrelative:hetuvan.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "phanmemchinh.py",
+              "DocumentMoniker": "E:\\Giaodienkhaithacdulieu\\khaithacdulieu\\phanmemchinh.py",
+              "RelativeDocumentMoniker": "phanmemchinh.py",
+              "ToolTip": "E:\\Giaodienkhaithacdulieu\\khaithacdulieu\\phanmemchinh.py",
+              "RelativeToolTip": "phanmemchinh.py",
+              "ViewState": "AgIAANgAAAAAAAAAAAAYwOsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-09-29T07:30:32.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "hetuvan.py",
+              "DocumentMoniker": "E:\\Giaodienkhaithacdulieu\\khaithacdulieu\\hetuvan.py",
+              "RelativeDocumentMoniker": "hetuvan.py",
+              "ToolTip": "E:\\Giaodienkhaithacdulieu\\khaithacdulieu\\hetuvan.py",
+              "RelativeToolTip": "hetuvan.py",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAqwFoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-09-29T06:53:45.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "app_giasu.py",
+              "DocumentMoniker": "E:\\Giaodienkhaithacdulieu\\khaithacdulieu\\app_giasu.py",
+              "RelativeDocumentMoniker": "app_giasu.py",
+              "ToolTip": "E:\\Giaodienkhaithacdulieu\\khaithacdulieu\\app_giasu.py",
+              "RelativeToolTip": "app_giasu.py",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAQwKEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-09-28T11:20:22.827Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
